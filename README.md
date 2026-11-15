@@ -11,3 +11,5 @@ To develop practical software solutions that automate and improve everyday busin
 1. Business Inventory and Sales Management System.
 2. Training Center Management System. 
 3. Persona AI Assistant.
+
+This project is maintained using Git and Github.

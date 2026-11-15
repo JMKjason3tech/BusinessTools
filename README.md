@@ -25,5 +25,7 @@ Remote developer contribution: Sales management improvements.
 1. Product registration.
 2. Stock monitoring.
 3. Stock adjustments.
-4. Supplier management.
-5. Low-stock notifications.
+4. Stock adjustment reasons.
+5. Stock adjustment history.
+6. Supplier management.
+7. Low-stock notifications.

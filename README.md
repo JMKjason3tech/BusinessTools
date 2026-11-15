@@ -17,3 +17,15 @@ This project is maintained using Git and Github.
 Local developer contribution: Inventory management improvements.
 
 Remote developer contribution: Sales management improvements.
+
+## Inventory Management Development
+
+ The inventory management module will handle:
+
+1. Product registration.
+2. Stock monitoring.
+3. Stock adjustments.
+4. Stock adjustment reasons.
+5. Stock adjustment history.
+6. Supplier management.
+7. Low-stock notifications.

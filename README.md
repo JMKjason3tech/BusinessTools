@@ -14,4 +14,6 @@ To develop practical software solutions that automate and improve everyday busin
 
 This project is maintained using Git and Github.
 
+Local developer contribution: Inventory management improvements.
+
 Remote developer contribution: Sales management improvements.

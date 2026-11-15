@@ -13,3 +13,5 @@ To develop practical software solutions that automate and improve everyday busin
 3. Persona AI Assistant.
 
 This project is maintained using Git and Github.
+
+Local developer contribution: Inventory management improvements.

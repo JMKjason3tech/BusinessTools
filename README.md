@@ -4,7 +4,7 @@ A collection of practical business software projects
 
 ## Purpose
 
-To develope practical software solutions that improve everyday business management systems.
+To develop practical software solutions that automate and improve everyday business operations.
 
 ## Planned Projects
 

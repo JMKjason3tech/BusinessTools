@@ -1,0 +1,3 @@
+Customer: John Kamau
+Product: Office Chair
+Quantity: 5

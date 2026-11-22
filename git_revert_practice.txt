@@ -1,1 +1,3 @@
-Stock: 200
+Product: Laptop
+Price: KES 85000
+Stock: 20

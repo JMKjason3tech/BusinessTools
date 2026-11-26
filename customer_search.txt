@@ -1,0 +1,53 @@
+CUSTOMER SEARCH MODULE
+
+1.PURPOSE
+
+Allow authorized business staff to locate registered customers quickly and accurately.
+
+2.SEARCH CRITERIA
+
+The system must support searching customers using:
+
+- Customer ID.
+- Phone number.
+- Customer name.
+- Email address.
+
+3.SEARCH BEHAVIOUR
+
+- Customer ID: Exact matching.
+- Phone number: Exact matching after normalizing formatting differences, including
+		spaces, hyphens and parentheses.
+- Customer name: Partial matching.
+- Email address: Exact matching, case-insensitive.
+
+4.SEARCH RESULTS
+
+For every matching customer, display:
+
+- Customer ID
+- Full name
+- Phone number
+- Email address
+- Account status
+
+5.MULTIPLE MATCHES
+
+Display all matching customers in an organized results list.
+Allow staff to distinguish customers using their Customer ID and contact details.
+
+6.NO MATCHES
+
+Display a clear message when no registered customer matches the search criteria.
+
+7.INPUT VALIDATION
+
+- Reject empty search inputs.
+- Display a clear validation message for invalid search inputs.
+
+8.DATA HANDLING
+
+- Email comparisons must be case-insensitive.
+- Phone number normalization must ignore spaces, hyphens and parentheses when comparing numbers.
+- The normalization process must preserve the actual phone digits and any country code.
+- Phone numbers must be compared using their normalized values.

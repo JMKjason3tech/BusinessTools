@@ -1,0 +1,14 @@
+CUSTOMER SEARCH MODULE
+
+Purpose:
+Allow business staff to find registered customers quickly.
+
+Search criteria:
+- Customer ID.
+- Phone number.
+- Customer name.
+
+Expected results:
+- Display matching customer details.
+- Display the customer's account status.
+- Display a message when no customer is found.

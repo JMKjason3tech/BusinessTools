@@ -16,7 +16,8 @@ The system must support searching customers using:
 3.SEARCH BEHAVIOUR
 
 - Customer ID: Exact matching.
-- Phone number: Exact matching after normalizing formatting differences such as spaces
+- Phone number: Exact matching after normalizing formatting differences, including
+		spaces, hyphens and parentheses.
 - Customer name: Partial matching.
 - Email address: Exact matching, case-insensitive.
 
@@ -47,4 +48,6 @@ Display a clear message when no registered customer matches the search criteria.
 8.DATA HANDLING
 
 - Email comparisons must be case-insensitive.
-- Phone number formatting differences must not prevent a valid match.
+- Phone number normalization must ignore spaces, hyphens and parentheses when comparing numbers.
+- The normalization process must preserve the actual phone digits and any country code.
+- Phone numbers must be compared using their normalized values.
